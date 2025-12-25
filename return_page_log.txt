@@ -1,0 +1,1048 @@
+MercadoPago\Resources\Payment Object
+(
+    [response:MercadoPago\Net\MPResource:private] => MercadoPago\Net\MPResponse Object
+        (
+            [status_code:MercadoPago\Net\MPResponse:private] => 200
+            [content:MercadoPago\Net\MPResponse:private] => Array
+                (
+                    [accounts_info] => 
+                    [acquirer_reconciliation] => Array
+                        (
+                        )
+
+                    [additional_info] => Array
+                        (
+                            [authentication_code] => 
+                            [available_balance] => 
+                            [bank_info] => Array
+                                (
+                                    [is_same_bank_account_owner] => 1
+                                )
+
+                            [ip_address] => 170.244.202.198
+                            [items] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [category_id] => 
+                                            [description] => Taverna do Porão
+                                            [id] => 2
+                                            [picture_url] => 
+                                            [quantity] => 1
+                                            [title] => Taverna do Porão
+                                            [unit_price] => 1
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [category_id] => 
+                                            [description] => Taxa de serviço
+                                            [id] => 669ce35f26854
+                                            [picture_url] => 
+                                            [quantity] => 1
+                                            [title] => Taxa
+                                            [unit_price] => 5
+                                        )
+
+                                )
+
+                            [nsu_processadora] => 
+                            [payer] => Array
+                                (
+                                    [first_name] => Julio Cezar da Costa Reis
+                                )
+
+                        )
+
+                    [authorization_code] => 
+                    [binary_mode] => 
+                    [brand_id] => 
+                    [build_version] => 3.61.0
+                    [call_for_authorize_id] => 
+                    [callback_url] => 
+                    [captured] => 1
+                    [card] => Array
+                        (
+                        )
+
+                    [charges_details] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [accounts] => Array
+                                        (
+                                            [from] => collector
+                                            [to] => mp
+                                        )
+
+                                    [amounts] => Array
+                                        (
+                                            [original] => 0.06
+                                            [refunded] => 0
+                                        )
+
+                                    [client_id] => 0
+                                    [date_created] => 2024-07-21T06:31:04.000-04:00
+                                    [id] => 83072439697-001
+                                    [last_updated] => 2024-07-21T06:31:04.000-04:00
+                                    [metadata] => Array
+                                        (
+                                        )
+
+                                    [name] => mercadopago_fee
+                                    [refund_charges] => Array
+                                        (
+                                        )
+
+                                    [reserve_id] => 
+                                    [type] => fee
+                                )
+
+                        )
+
+                    [collector_id] => 716560657
+                    [corporation_id] => 
+                    [counter_currency] => 
+                    [coupon_amount] => 0
+                    [currency_id] => BRL
+                    [date_approved] => 2024-07-21T06:31:34.000-04:00
+                    [date_created] => 2024-07-21T06:31:04.000-04:00
+                    [date_last_updated] => 2024-07-21T06:31:37.000-04:00
+                    [date_of_expiration] => 2024-07-22T06:31:04.000-04:00
+                    [deduction_schema] => PROACTIVE_3
+                    [description] => Taverna do Porão
+                    [differential_pricing_id] => 
+                    [external_reference] => 4dfa6d07-9545-48af-9b00-103d037991e3
+                    [fee_details] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [amount] => 0.06
+                                    [fee_payer] => collector
+                                    [type] => mercadopago_fee
+                                )
+
+                        )
+
+                    [financing_group] => 
+                    [id] => 83072439697
+                    [installments] => 1
+                    [integrator_id] => 
+                    [issuer_id] => 12501
+                    [live_mode] => 1
+                    [marketplace_owner] => 716560657
+                    [merchant_account_id] => 
+                    [merchant_number] => 
+                    [metadata] => Array
+                        (
+                        )
+
+                    [money_release_date] => 2024-07-21T06:31:34.000-04:00
+                    [money_release_schema] => 
+                    [money_release_status] => released
+                    [notification_url] => https://ingressobalada.com.br/notificacoes_mercadopago.php
+                    [operation_type] => regular_payment
+                    [order] => Array
+                        (
+                            [id] => 20990702161
+                            [type] => mercadopago
+                        )
+
+                    [payer] => Array
+                        (
+                            [email] => XXXXXXXXXXX
+                            [entity_type] => 
+                            [first_name] => 
+                            [id] => 1795248091
+                            [identification] => Array
+                                (
+                                    [number] => 
+                                    [type] => 
+                                )
+
+                            [last_name] => 
+                            [operator_id] => 
+                            [phone] => Array
+                                (
+                                    [number] => 
+                                    [extension] => 
+                                    [area_code] => 
+                                )
+
+                            [type] => 
+                        )
+
+                    [payment_method] => Array
+                        (
+                            [id] => pix
+                            [issuer_id] => 12501
+                            [type] => bank_transfer
+                        )
+
+                    [payment_method_id] => pix
+                    [payment_type_id] => bank_transfer
+                    [platform_id] => 
+                    [point_of_interaction] => Array
+                        (
+                            [application_data] => Array
+                                (
+                                    [name] => checkout-off
+                                    [version] => v2
+                                )
+
+                            [business_info] => Array
+                                (
+                                    [branch] => Merchant Services
+                                    [sub_unit] => checkout_pro
+                                    [unit] => online_payments
+                                )
+
+                            [sub_type] => INTER_PSP
+                            [transaction_data] => Array
+                                (
+                                    [bank_info] => Array
+                                        (
+                                            [collector] => Array
+                                                (
+                                                    [account_holder_name] => Lacione Ramos Ferreira
+                                                    [account_id] => 81361321996
+                                                    [long_name] => Mercadopago.com Representações Ltda.
+                                                    [transfer_account_id] => 
+                                                )
+
+                                            [is_same_bank_account_owner] => 1
+                                            [origin_bank_id] => 
+                                            [origin_wallet_id] => 
+                                            [payer] => Array
+                                                (
+                                                    [account_id] => 9250308030
+                                                    [external_account_id] => 
+                                                    [id] => 
+                                                    [identification] => Array
+                                                        (
+                                                        )
+
+                                                    [long_name] => Caixa Econômica Federal
+                                                )
+
+                                        )
+
+                                    [bank_transfer_id] => 19613838003
+                                    [e2e_id] => 
+                                    [financial_institution] => 1
+                                    [infringement_notification] => Array
+                                        (
+                                            [status] => 
+                                            [type] => 
+                                        )
+
+                                    [qr_code] => 00020126360014br.gov.bcb.pix0114+554199707808252040000530398654046.005802BR5920LACIONERAMOSFERREIRA6015Pontal do Paran62240520mpqrinter830724396976304B54C
+                                    [qr_code_base64] => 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
+                                    [ticket_url] => https://www.mercadopago.com.br/payments/83072439697/ticket?caller_id=1795248091&hash=d73f3d31-411b-4f6b-a969-c433e95777c7
+                                    [transaction_id] => PIXE003603052024072110310a8eef92472
+                                )
+
+                            [type] => CHECKOUT
+                        )
+
+                    [pos_id] => 
+                    [processing_mode] => aggregator
+                    [refunds] => Array
+                        (
+                        )
+
+                    [release_info] => 
+                    [shipping_amount] => 0
+                    [sponsor_id] => 
+                    [statement_descriptor] => 
+                    [status] => approved
+                    [status_detail] => accredited
+                    [store_id] => 
+                    [tags] => 
+                    [taxes_amount] => 0
+                    [transaction_amount] => 6
+                    [transaction_amount_refunded] => 0
+                    [transaction_details] => Array
+                        (
+                            [acquirer_reference] => 
+                            [bank_transfer_id] => 19613838003
+                            [external_resource_url] => 
+                            [financial_institution] => 1
+                            [installment_amount] => 0
+                            [net_received_amount] => 5.94
+                            [overpaid_amount] => 0
+                            [payable_deferral_period] => 
+                            [payment_method_reference_id] => 
+                            [total_paid_amount] => 6
+                            [transaction_id] => PIXE003603052024072110310a8eef92472
+                        )
+
+                )
+
+        )
+
+    [id] => 83072439697
+    [acquirer_reconciliation] => Array
+        (
+        )
+
+    [sponsor_id] => 
+    [operation_type] => regular_payment
+    [brand_id] => 
+    [build_version] => 3.61.0
+    [binary_mode] => 
+    [external_reference] => 4dfa6d07-9545-48af-9b00-103d037991e3
+    [financing_group] => 
+    [status] => approved
+    [status_detail] => accredited
+    [store_id] => 
+    [taxes_amount] => 0
+    [date_created] => 2024-07-21T06:31:04.000-04:00
+    [live_mode] => 1
+    [date_last_updated] => 2024-07-21T06:31:37.000-04:00
+    [date_of_expiration] => 2024-07-22T06:31:04.000-04:00
+    [deduction_schema] => PROACTIVE_3
+    [date_approved] => 2024-07-21T06:31:34.000-04:00
+    [money_release_date] => 2024-07-21T06:31:34.000-04:00
+    [money_release_schema] => 
+    [money_release_status] => released
+    [currency_id] => BRL
+    [transaction_amount] => 6
+    [transaction_amount_refunded] => 0
+    [payer] => MercadoPago\Resources\Payment\Payer Object
+        (
+            [type] => 
+            [id] => 1795248091
+            [email] => XXXXXXXXXXX
+            [identification] => MercadoPago\Resources\Common\Identification Object
+                (
+                    [type] => 
+                    [number] => 
+                )
+
+            [first_name] => 
+            [last_name] => 
+            [entity_type] => 
+            [phone] => MercadoPago\Resources\Common\Phone Object
+                (
+                    [area_code] => 
+                    [number] => 
+                    [extension] => 
+                )
+
+            [operator_id] => 
+            [map:MercadoPago\Resources\Payment\Payer:private] => Array
+                (
+                    [identification] => MercadoPago\Resources\Common\Identification
+                    [phone] => MercadoPago\Resources\Common\Phone
+                )
+
+        )
+
+    [collector_id] => 716560657
+    [counter_currency] => 
+    [payment_method_id] => pix
+    [payment_method] => MercadoPago\Resources\Payment\PaymentMethod Object
+        (
+            [id] => pix
+            [type] => bank_transfer
+            [issuer_id] => 12501
+            [map:MercadoPago\Resources\Payment\PaymentMethod:private] => Array
+                (
+                    [data] => MercadoPago\Resources\Payment\PaymentMethodData
+                )
+
+        )
+
+    [payment_type_id] => bank_transfer
+    [pos_id] => 
+    [transaction_details] => MercadoPago\Resources\Payment\TransactionDetails Object
+        (
+            [financial_institution] => 1
+            [net_received_amount] => 5.94
+            [total_paid_amount] => 6
+            [installment_amount] => 0
+            [overpaid_amount] => 0
+            [external_resource_url] => 
+            [payment_method_reference_id] => 
+            [acquirer_reference] => 
+            [payable_deferral_period] => 
+            [bank_transfer_id] => 19613838003
+            [transaction_id] => PIXE003603052024072110310a8eef92472
+        )
+
+    [fee_details] => Array
+        (
+            [0] => MercadoPago\Resources\Payment\FeeDetails Object
+                (
+                    [type] => mercadopago_fee
+                    [fee_payer] => collector
+                    [amount] => 0.06
+                )
+
+        )
+
+    [differential_pricing_id] => 
+    [authorization_code] => 
+    [captured] => 1
+    [card] => Array
+        (
+        )
+
+    [call_for_authorize_id] => 
+    [statement_descriptor] => 
+    [shipping_amount] => 0
+    [additional_info] => MercadoPago\Resources\Payment\AdditionalInfo Object
+        (
+            [ip_address] => 170.244.202.198
+            [payer] => MercadoPago\Resources\Payment\AdditionalInfoPayer Object
+                (
+                    [first_name] => Julio Cezar da Costa Reis
+                    [map:MercadoPago\Resources\Payment\AdditionalInfoPayer:private] => Array
+                        (
+                            [phone] => MercadoPago\Resources\Common\Phone
+                            [address] => MercadoPago\Resources\Common\Address
+                        )
+
+                )
+
+            [available_balance] => 
+            [nsu_processadora] => 
+            [authentication_code] => 
+            [map:MercadoPago\Resources\Payment\AdditionalInfo:private] => Array
+                (
+                    [payer] => MercadoPago\Resources\Payment\AdditionalInfoPayer
+                    [shipments] => MercadoPago\Resources\Payment\Shipments
+                )
+
+        )
+
+    [coupon_amount] => 0
+    [installments] => 1
+    [description] => Taverna do Porão
+    [notification_url] => https://ingressobalada.com.br/notificacoes_mercadopago.php
+    [issuer_id] => 12501
+    [processing_mode] => aggregator
+    [merchant_account_id] => 
+    [merchant_number] => 
+    [metadata] => Array
+        (
+        )
+
+    [callback_url] => 
+    [marketplace_owner] => 716560657
+    [integrator_id] => 
+    [corporation_id] => 
+    [platform_id] => 
+    [point_of_interaction] => MercadoPago\Resources\Payment\PointOfInteraction Object
+        (
+            [type] => CHECKOUT
+            [sub_type] => INTER_PSP
+            [application_data] => MercadoPago\Resources\Payment\ApplicationData Object
+                (
+                    [name] => checkout-off
+                    [version] => v2
+                )
+
+            [transaction_data] => MercadoPago\Resources\Payment\TransactionData Object
+                (
+                    [qr_code] => 00020126360014br.gov.bcb.pix0114+554199707808252040000530398654046.005802BR5920LACIONERAMOSFERREIRA6015Pontal do Paran62240520mpqrinter830724396976304B54C
+                    [qr_code_base64] => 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
+                    [transaction_id] => PIXE003603052024072110310a8eef92472
+                    [bank_transfer_id] => 19613838003
+                    [financial_institution] => 1
+                    [bank_info] => MercadoPago\Resources\Payment\BankInfo Object
+                        (
+                            [payer] => MercadoPago\Resources\Payment\BankInfoPayer Object
+                                (
+                                    [id] => 
+                                    [account_id] => 9250308030
+                                    [long_name] => Caixa Econômica Federal
+                                    [external_account_id] => 
+                                    [identification] => Array
+                                        (
+                                        )
+
+                                )
+
+                            [collector] => MercadoPago\Resources\Payment\BankInfoCollector Object
+                                (
+                                    [account_id] => 81361321996
+                                    [long_name] => Mercadopago.com Representações Ltda.
+                                    [account_holder_name] => Lacione Ramos Ferreira
+                                    [transfer_account_id] => 
+                                )
+
+                            [is_same_bank_account_owner] => 1
+                            [origin_bank_id] => 
+                            [origin_wallet_id] => 
+                            [map:MercadoPago\Resources\Payment\BankInfo:private] => Array
+                                (
+                                    [payer] => MercadoPago\Resources\Payment\BankInfoPayer
+                                    [collector] => MercadoPago\Resources\Payment\BankInfoCollector
+                                )
+
+                        )
+
+                    [ticket_url] => https://www.mercadopago.com.br/payments/83072439697/ticket?caller_id=1795248091&hash=d73f3d31-411b-4f6b-a969-c433e95777c7
+                    [e2e_id] => 
+                    [map:MercadoPago\Resources\Payment\TransactionData:private] => Array
+                        (
+                            [bank_info] => MercadoPago\Resources\Payment\BankInfo
+                        )
+
+                )
+
+            [map:MercadoPago\Resources\Payment\PointOfInteraction:private] => Array
+                (
+                    [application_data] => MercadoPago\Resources\Payment\ApplicationData
+                    [transaction_data] => MercadoPago\Resources\Payment\TransactionData
+                )
+
+        )
+
+    [accounts_info] => 
+    [tags] => 
+    [refunds] => Array
+        (
+        )
+
+    [map:MercadoPago\Resources\Payment:private] => Array
+        (
+            [payer] => MercadoPago\Resources\Payment\Payer
+            [fee_details] => MercadoPago\Resources\Payment\FeeDetails
+            [additional_info] => MercadoPago\Resources\Payment\AdditionalInfo
+            [transaction_details] => MercadoPago\Resources\Payment\TransactionDetails
+            [card] => MercadoPago\Resources\Payment\Card
+            [point_of_interaction] => MercadoPago\Resources\Payment\PointOfInteraction
+            [payment_method] => MercadoPago\Resources\Payment\PaymentMethod
+            [metadata] => MercadoPago\Resources\Payment\Metadata
+            [three_ds_info] => MercadoPago\Resources\Payment\ThreeDSInfo
+        )
+
+    [release_info] => 
+)
+MercadoPago\Resources\Payment Object
+(
+    [response:MercadoPago\Net\MPResource:private] => MercadoPago\Net\MPResponse Object
+        (
+            [status_code:MercadoPago\Net\MPResponse:private] => 200
+            [content:MercadoPago\Net\MPResponse:private] => Array
+                (
+                    [accounts_info] => 
+                    [acquirer_reconciliation] => Array
+                        (
+                        )
+
+                    [additional_info] => Array
+                        (
+                            [authentication_code] => 
+                            [available_balance] => 
+                            [bank_info] => Array
+                                (
+                                    [is_same_bank_account_owner] => 1
+                                )
+
+                            [ip_address] => 170.244.202.198
+                            [items] => Array
+                                (
+                                    [0] => Array
+                                        (
+                                            [category_id] => 
+                                            [description] => Taverna do Porão
+                                            [id] => 2
+                                            [picture_url] => 
+                                            [quantity] => 1
+                                            [title] => Taverna do Porão
+                                            [unit_price] => 1
+                                        )
+
+                                    [1] => Array
+                                        (
+                                            [category_id] => 
+                                            [description] => Taxa de serviço
+                                            [id] => 669ce952b06f2
+                                            [picture_url] => 
+                                            [quantity] => 1
+                                            [title] => Taxa
+                                            [unit_price] => 5
+                                        )
+
+                                )
+
+                            [nsu_processadora] => 
+                            [payer] => Array
+                                (
+                                    [first_name] => Julio Cezar da Costa Reis
+                                )
+
+                        )
+
+                    [authorization_code] => 
+                    [binary_mode] => 
+                    [brand_id] => 
+                    [build_version] => 3.61.0
+                    [call_for_authorize_id] => 
+                    [callback_url] => 
+                    [captured] => 1
+                    [card] => Array
+                        (
+                        )
+
+                    [charges_details] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [accounts] => Array
+                                        (
+                                            [from] => collector
+                                            [to] => mp
+                                        )
+
+                                    [amounts] => Array
+                                        (
+                                            [original] => 0.06
+                                            [refunded] => 0
+                                        )
+
+                                    [client_id] => 0
+                                    [date_created] => 2024-07-21T06:56:28.000-04:00
+                                    [id] => 83072858783-001
+                                    [last_updated] => 2024-07-21T06:56:28.000-04:00
+                                    [metadata] => Array
+                                        (
+                                        )
+
+                                    [name] => mercadopago_fee
+                                    [refund_charges] => Array
+                                        (
+                                        )
+
+                                    [reserve_id] => 
+                                    [type] => fee
+                                )
+
+                        )
+
+                    [collector_id] => 716560657
+                    [corporation_id] => 
+                    [counter_currency] => 
+                    [coupon_amount] => 0
+                    [currency_id] => BRL
+                    [date_approved] => 2024-07-21T06:57:23.000-04:00
+                    [date_created] => 2024-07-21T06:56:28.000-04:00
+                    [date_last_updated] => 2024-07-21T06:57:27.000-04:00
+                    [date_of_expiration] => 2024-07-22T06:56:28.000-04:00
+                    [deduction_schema] => PROACTIVE_3
+                    [description] => Taverna do Porão
+                    [differential_pricing_id] => 
+                    [external_reference] => 9a3d334f-3041-4053-971a-b645f3b10aca
+                    [fee_details] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [amount] => 0.06
+                                    [fee_payer] => collector
+                                    [type] => mercadopago_fee
+                                )
+
+                        )
+
+                    [financing_group] => 
+                    [id] => 83072858783
+                    [installments] => 1
+                    [integrator_id] => 
+                    [issuer_id] => 12501
+                    [live_mode] => 1
+                    [marketplace_owner] => 716560657
+                    [merchant_account_id] => 
+                    [merchant_number] => 
+                    [metadata] => Array
+                        (
+                        )
+
+                    [money_release_date] => 2024-07-21T06:57:23.000-04:00
+                    [money_release_schema] => 
+                    [money_release_status] => released
+                    [notification_url] => https://ingressobalada.com.br/notificacoes_mercadopago.php
+                    [operation_type] => regular_payment
+                    [order] => Array
+                        (
+                            [id] => 20990826539
+                            [type] => mercadopago
+                        )
+
+                    [payer] => Array
+                        (
+                            [email] => XXXXXXXXXXX
+                            [entity_type] => 
+                            [first_name] => 
+                            [id] => 1795248091
+                            [identification] => Array
+                                (
+                                    [number] => 
+                                    [type] => 
+                                )
+
+                            [last_name] => 
+                            [operator_id] => 
+                            [phone] => Array
+                                (
+                                    [number] => 
+                                    [extension] => 
+                                    [area_code] => 
+                                )
+
+                            [type] => 
+                        )
+
+                    [payment_method] => Array
+                        (
+                            [id] => pix
+                            [issuer_id] => 12501
+                            [type] => bank_transfer
+                        )
+
+                    [payment_method_id] => pix
+                    [payment_type_id] => bank_transfer
+                    [platform_id] => 
+                    [point_of_interaction] => Array
+                        (
+                            [application_data] => Array
+                                (
+                                    [name] => checkout-off
+                                    [version] => v2
+                                )
+
+                            [business_info] => Array
+                                (
+                                    [branch] => Merchant Services
+                                    [sub_unit] => checkout_pro
+                                    [unit] => online_payments
+                                )
+
+                            [sub_type] => INTER_PSP
+                            [transaction_data] => Array
+                                (
+                                    [bank_info] => Array
+                                        (
+                                            [collector] => Array
+                                                (
+                                                    [account_holder_name] => Lacione Ramos Ferreira
+                                                    [account_id] => 81361321996
+                                                    [long_name] => Mercadopago.com Representações Ltda.
+                                                    [transfer_account_id] => 
+                                                )
+
+                                            [is_same_bank_account_owner] => 1
+                                            [origin_bank_id] => 
+                                            [origin_wallet_id] => 
+                                            [payer] => Array
+                                                (
+                                                    [account_id] => 9250308030
+                                                    [external_account_id] => 
+                                                    [id] => 
+                                                    [identification] => Array
+                                                        (
+                                                        )
+
+                                                    [long_name] => Caixa Econômica Federal
+                                                )
+
+                                        )
+
+                                    [bank_transfer_id] => 19625540124
+                                    [e2e_id] => 
+                                    [financial_institution] => 1
+                                    [infringement_notification] => Array
+                                        (
+                                            [status] => 
+                                            [type] => 
+                                        )
+
+                                    [qr_code] => 00020126360014br.gov.bcb.pix0114+554199707808252040000530398654046.005802BR5920LACIONERAMOSFERREIRA6015Pontal do Paran62240520mpqrinter8307285878363043BAE
+                                    [qr_code_base64] => iVBORw0KGgoAAAANSUhEUgAABRQAAAUUAQAAAACGnaNFAAANhklEQVR4Xu3aQZIjtw5FUXrUy8ilKpeqJXjYo8rfAB6RIFOy45dZdmfFfSMWCQKHGkkR1Y7fPn+2eef3C8Y1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1uZ/xZxuz/dr54zj2XwvP7rt/2PLZfhwfpfTxa2dM7tjix3m97lgfb5hHER/Rg/FcYMSIEWMcRjCeC4wYMWKMw8gdjfUwaB/TEPXWgwrNHuQ7w5Hm+4PsyGOdNStrtn44MzDaEUaMGPsxxhKMDeOBESNGz/cwWsvxXrTM+WqQO1kzP0g7FhlNVPvs/qdmecN4K0aMx6t7HowYtZM1GJXrPQ9GjNrJGozK9Z4HI0btZM1/ZrwOyQY6KtF1L848sv+Z8g4NxViC0YOxBiPGhtGC0YOxBiPG9k2N2cCTiyhWCj+TfVoYvdgW/rJcWArWg7EEI8YD44ERI0aMff3oxbbAeGD8dsZM3sv5D98fe1vqgyyjqBRvcW63/GUm0o4WFowYPRgxYhyOLBgxejBixDgcWb6BcYzG5vyvXAzB+OnFEIyfXgzB+OnFEIyfXgzB+OnFEIyfXgzB+OnFEIyfXgy5ufFVXn6jt5bjl32LT4uFx44+4kfDCHkcz7hui0l0DcYDYwYjRow1GA+MGYwYMdbc0ehjS37YptFyiHoLcl1M8fkSTepW+FaT2HxrBGPDqGDEeMy0XEzB6MGI8ZhpuZiC0YMR4zHTcjFluTHvlUgtWnayhZLzdd1EnlJc3qoaTxTXD+ZxYMSoYMTYMGI8jzCWYMTYMH47o0RbXSiFfxXVd2Ss2GvKTmKHnfHWs+llPRgxYtzHHYwYFYwYMe7jDkaMyv2MamnzvUrle98ZFsKK9vAGvhAkrmfDmqGmqAdaBmOcY3zGPYwYMWYwxjnGZ9zDiBFj5o7GETLn4VUJqbSS64P0DjtS8bVmPjqDESPGVzXz0RmMGDG+qpmPzmDEiPFVzXx0BuPXGFvM19d2g3hyp7wjaYn16wE5hifmjs1vw1u1yJoytAdjT+5gxHjWYMSYwYgRI8YQYLyn0ecPqaJHLxyMqnlV7A3jiW24PheHcbzVgxHjmXmsByPGuRhjZh7rwYhxLsaYmcd6MGKci7/EmFFv/x1Qdi4NfKfe2pv9ejhi/vVI0dHD+fmO1yMwvjhSMGJUQ4wYj3kaRowYvSFGjMc87fc0Klau5DTP7nu1wXDkxWWaFnmUxWWEYb3GjubPI4IxFnmEcYuD/dIAYwRjLPII4xYH+6UBxgjGWOQRxi0O9ksDjBGMscijJcafvcZ/IjzGIWqgRfYuO+MQO/IMfUa+LZLv061Yb+3BGMFYemPEWHcwKhgx9p08wogRo+c2xqhK0TH0Hmr8SNgy7e07HtEhijPzkY3QrAhGjBgxYlQwqhhjw5h5ekvPfIQRo3IHo6IGA1Y7ltpy9yEZP7LrTtt6TS6yj2riZWqo12PEOMYaqBPGA6OyN4wWjL0mF9lHNRiVvWG0YOw1ucg+qsGo7O3fN2qIaFuUW29Birr0Vo0nrqt43Ans+Ogsfh+M0w5GjH8TjNMORox/E4zTDkaMfxOM084S48/LPZ8f03yRoq1X2JHHHpSLscYyvyyjoVrY9SkYe40F44ERo8eO1BujgtGDEWNfYMSYuY0xkkOy5Tjk2QtVk0exmBv6zn4u9KDoU2dF9HlEMGLEiBEjxvMoFnNDjBgx9kLV5FEs5oYYf0uj3RPEUkW5Y5Fo6zs21qdZcoj6lCOlvKMeWfEUjP36DLFgxNi3z2Ds12eIBSPGvn0GY78+QywYMfbtMxj79Rli+YfG4d7YwPi1eDCO/HiZrvutvdfECG+Ys+zIawo/grFhxNivxwJjwxjB2DBi7NdjgbFhjNzRWGmHD1E0dq6JRYsjT5m2RbH1eWV8c/SMzmcwvodgxIix98A4z8f49ugZnc9gfA/BiBFj7/HVRq9qvXcM8fmXeyNfUbElp2WNaJ7sPB1p+hSMtQYjRow9GDFixIixxHYUjHc0Jq0McZotWnRSjUULN8bYPPJcd1L07LfmnWScwXjZmUV2hBFjBuNlZxbZEUaMGYyXnVlkRxgxZjBedmaRHf2fRqdNqeX7fNgCcs38MnXezl4Jma/rZWcwxvpxdt7OXhjHYLRgjPXj7LydvTCOwWjBGOvH2Xk7e2Ecg9GCMdaPs/N29vqHxlKlhX2R/+jTMr6jo1e3hpojnpi/DPL1I/ZRdyIYa82BESNGjBmMtebAiBEjxsz9jOOQ/RyrIbZQtvi7jB1uKXnr+kTVaETeygedwYgRowWjent2h2DEiBGjBaN6e3aHYLyf0WNjyxf5jHfKlN7KM2ryVkz7iGL9CrHko119vXUJRowYMWYwDsGIESPGDMYhdzSqZaH5PWt5FJEtivHNrXyibkWy+O3H4LPOYMR43msYMWIswYjxvNcwYsRYclujVX3EEOUZ24ZVJIoaFUttqfOj5igPyh3rPImuOxgxXjp5ML7bwYjx0smD8d0ORoyXTh6M73Ywfo3xiCFeZS19bNzz3lqUqCbnWzTk2Rw70Mo7lGxYOuuJEYwNoy8wKhg9GC0YG0ZfYFQwejBa7mf8OdwL0VGwe28QY3WU87WTTyzY3NH8Z120fr32OYMRI0aMFoxxowYjRowYLRjjRs0djX5vxrYqur4jM+48akOfH30E0ZHx/ahEL+vBiPEsx4gRYw1GjGc5RowYa25qDIgajPf2usgfDeWWR4uHN9TCYzUyPuO6JW8lfwpGjBgxYsSIsf6FEWPDqFvfzpjZ6qF66wdB7pRommWcby/7GBb5IMv4wYhxBiPGyFYPMWI8g1HBWBcYMeoWRgXjTYzbMYqipd+znVo83Co7rV/P4prh6NVbMWpnhmDE6ME43sKoYMSIEeN0C6NyB2PS9P29TZ0SG+84LjWenG99FN8pr8+XWfKJ7cK3YHSBB2M9wohxDEaMGPsRRoxjMN7B6PdioXJvkGOTFvNziEdHE18iPbHsjCOunc9gxDg0wIgRYwYjxqEBRowYM/czKnlPefQD2/EhIRoX85HN95ddx4ZINfOsuRgjxvmeYjsYMV6OMF7vKbaDEePlCOP1nmI7GDFejr7MWKeVBls/ssXRd3xhxcrPuJzX5x8fEd9JvqXOuj4II0aMB0ZbHBhz0YMRI0aMtjgw5qLnfsYy5JhoZYjHdsQfjx7eJyGaXxoqfms60ieEsWG0YMR4gWDE2DBaMGK8QDB+A+Nw+KuBl+/1Xplfa2LRwujTYlFjfaS2jIvSUIsejFMwYsR41mAswYgRI8ZSg7HkDkbP3raAxEJjtRAkUtV73xxqJLKxEmWxQ2Lx0YuV6aPCiBGjFWPMYMxgxIjRijFmMGbuZ5wO+7QcGwuvyYVFkDzS/OGJ4zvKrHJUd85gxBixsd5yWGCsRxGMGCM21lsOC4z1KIIRY8TGesthgbEeRTB+jTEbKDnNIbFTF0ZTTdnx5KL169Y5+7hobzkid+xlGDEeGDFixIjxDMZYYMT4fY2KjZ3nZ3wna2Kn0iKaJpodVVFJjtji7xc1GA+MGM9gxFiC8cCI8QxGjCU3NVqVsh0aYr8e6pBXNfmy/Kmhb/1x601Nxopz8UdQIhgx9nKMNRgxYsR43sNYgxHjHY2vqtTSF9ejiEO2WtMGUVl4rGHOUuyofgxnMGLEaA0xYmwYMSoYMfbF9SiC8bZGVdnYspOiOdkyiz0pypeVd1gkGhO38mOwYOxLjBgx1mDEiBFj38U4BuMdjdf42IcvNCR3FGuZUW8V585Q0/r1io1beTQEY98ZahpGjHPnHox9Z6hpGDHOnXsw9p2hpmHEOHfuwdh3hpr2z4xeVSJR5vFr2g8r3P1PzS8/I/IddWz0qUdTzfz6PIpgxHj2rsGIESNGjGfvGowYMd7RWA/LvYQUte/YkbDl+njr0Y92v5cv8wzX/dYlGDFaMGJUMJZgxGjBiFHBWHJTY3YKo1rOO1msnbiVyVtteqLnL27FTv2oMNqthhHjm1uxg1HBiDGu/sWt2MGoYMQYV//iVuxgVP5do2c7/F9dcpotskYZIF5Tkg/Ko3yrJ4a2V0cYSzB6tgMjRowejGcwerYDI0aMnu9hrJAcknn0W5PRi1vf0cKKdZSvf32EsWHEeIUor44wNowYrxDl1RHGhhHjFaK8OsLY/hVjZuikbP3w2fwdQfNii57oOxZdv7611GhHRxaMGD0YMZ7Z+uGzYSzBiNGCEaPn2TCW3NE4ZovtaOnf6J+t0LRTpum3gkQlqrHrHtWUPsN0jH4L45gttveGESNGBeMZjAdGjBhL7mf8PYNxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuCcY1wbgmGNcE45pgXBOMa4JxTTCuyZ//A0Qn4Yikml7VAAAAAElFTkSuQmCC
+                                    [ticket_url] => https://www.mercadopago.com.br/payments/83072858783/ticket?caller_id=1795248091&hash=6dcd1d6b-d441-429c-8b6a-1e191ae23819
+                                    [transaction_id] => PIXE0036030520240721105712e4038e88a
+                                )
+
+                            [type] => CHECKOUT
+                        )
+
+                    [pos_id] => 
+                    [processing_mode] => aggregator
+                    [refunds] => Array
+                        (
+                        )
+
+                    [release_info] => 
+                    [shipping_amount] => 0
+                    [sponsor_id] => 
+                    [statement_descriptor] => 
+                    [status] => approved
+                    [status_detail] => accredited
+                    [store_id] => 
+                    [tags] => 
+                    [taxes_amount] => 0
+                    [transaction_amount] => 6
+                    [transaction_amount_refunded] => 0
+                    [transaction_details] => Array
+                        (
+                            [acquirer_reference] => 
+                            [bank_transfer_id] => 19625540124
+                            [external_resource_url] => 
+                            [financial_institution] => 1
+                            [installment_amount] => 0
+                            [net_received_amount] => 5.94
+                            [overpaid_amount] => 0
+                            [payable_deferral_period] => 
+                            [payment_method_reference_id] => 
+                            [total_paid_amount] => 6
+                            [transaction_id] => PIXE0036030520240721105712e4038e88a
+                        )
+
+                )
+
+        )
+
+    [id] => 83072858783
+    [acquirer_reconciliation] => Array
+        (
+        )
+
+    [sponsor_id] => 
+    [operation_type] => regular_payment
+    [brand_id] => 
+    [build_version] => 3.61.0
+    [binary_mode] => 
+    [external_reference] => 9a3d334f-3041-4053-971a-b645f3b10aca
+    [financing_group] => 
+    [status] => approved
+    [status_detail] => accredited
+    [store_id] => 
+    [taxes_amount] => 0
+    [date_created] => 2024-07-21T06:56:28.000-04:00
+    [live_mode] => 1
+    [date_last_updated] => 2024-07-21T06:57:27.000-04:00
+    [date_of_expiration] => 2024-07-22T06:56:28.000-04:00
+    [deduction_schema] => PROACTIVE_3
+    [date_approved] => 2024-07-21T06:57:23.000-04:00
+    [money_release_date] => 2024-07-21T06:57:23.000-04:00
+    [money_release_schema] => 
+    [money_release_status] => released
+    [currency_id] => BRL
+    [transaction_amount] => 6
+    [transaction_amount_refunded] => 0
+    [payer] => MercadoPago\Resources\Payment\Payer Object
+        (
+            [type] => 
+            [id] => 1795248091
+            [email] => XXXXXXXXXXX
+            [identification] => MercadoPago\Resources\Common\Identification Object
+                (
+                    [type] => 
+                    [number] => 
+                )
+
+            [first_name] => 
+            [last_name] => 
+            [entity_type] => 
+            [phone] => MercadoPago\Resources\Common\Phone Object
+                (
+                    [area_code] => 
+                    [number] => 
+                    [extension] => 
+                )
+
+            [operator_id] => 
+            [map:MercadoPago\Resources\Payment\Payer:private] => Array
+                (
+                    [identification] => MercadoPago\Resources\Common\Identification
+                    [phone] => MercadoPago\Resources\Common\Phone
+                )
+
+        )
+
+    [collector_id] => 716560657
+    [counter_currency] => 
+    [payment_method_id] => pix
+    [payment_method] => MercadoPago\Resources\Payment\PaymentMethod Object
+        (
+            [id] => pix
+            [type] => bank_transfer
+            [issuer_id] => 12501
+            [map:MercadoPago\Resources\Payment\PaymentMethod:private] => Array
+                (
+                    [data] => MercadoPago\Resources\Payment\PaymentMethodData
+                )
+
+        )
+
+    [payment_type_id] => bank_transfer
+    [pos_id] => 
+    [transaction_details] => MercadoPago\Resources\Payment\TransactionDetails Object
+        (
+            [financial_institution] => 1
+            [net_received_amount] => 5.94
+            [total_paid_amount] => 6
+            [installment_amount] => 0
+            [overpaid_amount] => 0
+            [external_resource_url] => 
+            [payment_method_reference_id] => 
+            [acquirer_reference] => 
+            [payable_deferral_period] => 
+            [bank_transfer_id] => 19625540124
+            [transaction_id] => PIXE0036030520240721105712e4038e88a
+        )
+
+    [fee_details] => Array
+        (
+            [0] => MercadoPago\Resources\Payment\FeeDetails Object
+                (
+                    [type] => mercadopago_fee
+                    [fee_payer] => collector
+                    [amount] => 0.06
+                )
+
+        )
+
+    [differential_pricing_id] => 
+    [authorization_code] => 
+    [captured] => 1
+    [card] => Array
+        (
+        )
+
+    [call_for_authorize_id] => 
+    [statement_descriptor] => 
+    [shipping_amount] => 0
+    [additional_info] => MercadoPago\Resources\Payment\AdditionalInfo Object
+        (
+            [ip_address] => 170.244.202.198
+            [payer] => MercadoPago\Resources\Payment\AdditionalInfoPayer Object
+                (
+                    [first_name] => Julio Cezar da Costa Reis
+                    [map:MercadoPago\Resources\Payment\AdditionalInfoPayer:private] => Array
+                        (
+                            [phone] => MercadoPago\Resources\Common\Phone
+                            [address] => MercadoPago\Resources\Common\Address
+                        )
+
+                )
+
+            [available_balance] => 
+            [nsu_processadora] => 
+            [authentication_code] => 
+            [map:MercadoPago\Resources\Payment\AdditionalInfo:private] => Array
+                (
+                    [payer] => MercadoPago\Resources\Payment\AdditionalInfoPayer
+                    [shipments] => MercadoPago\Resources\Payment\Shipments
+                )
+
+        )
+
+    [coupon_amount] => 0
+    [installments] => 1
+    [description] => Taverna do Porão
+    [notification_url] => https://ingressobalada.com.br/notificacoes_mercadopago.php
+    [issuer_id] => 12501
+    [processing_mode] => aggregator
+    [merchant_account_id] => 
+    [merchant_number] => 
+    [metadata] => Array
+        (
+        )
+
+    [callback_url] => 
+    [marketplace_owner] => 716560657
+    [integrator_id] => 
+    [corporation_id] => 
+    [platform_id] => 
+    [point_of_interaction] => MercadoPago\Resources\Payment\PointOfInteraction Object
+        (
+            [type] => CHECKOUT
+            [sub_type] => INTER_PSP
+            [application_data] => MercadoPago\Resources\Payment\ApplicationData Object
+                (
+                    [name] => checkout-off
+                    [version] => v2
+                )
+
+            [transaction_data] => MercadoPago\Resources\Payment\TransactionData Object
+                (
+                    [qr_code] => 00020126360014br.gov.bcb.pix0114+554199707808252040000530398654046.005802BR5920LACIONERAMOSFERREIRA6015Pontal do Paran62240520mpqrinter8307285878363043BAE
+                    [qr_code_base64] => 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
+                    [transaction_id] => PIXE0036030520240721105712e4038e88a
+                    [bank_transfer_id] => 19625540124
+                    [financial_institution] => 1
+                    [bank_info] => MercadoPago\Resources\Payment\BankInfo Object
+                        (
+                            [payer] => MercadoPago\Resources\Payment\BankInfoPayer Object
+                                (
+                                    [id] => 
+                                    [account_id] => 9250308030
+                                    [long_name] => Caixa Econômica Federal
+                                    [external_account_id] => 
+                                    [identification] => Array
+                                        (
+                                        )
+
+                                )
+
+                            [collector] => MercadoPago\Resources\Payment\BankInfoCollector Object
+                                (
+                                    [account_id] => 81361321996
+                                    [long_name] => Mercadopago.com Representações Ltda.
+                                    [account_holder_name] => Lacione Ramos Ferreira
+                                    [transfer_account_id] => 
+                                )
+
+                            [is_same_bank_account_owner] => 1
+                            [origin_bank_id] => 
+                            [origin_wallet_id] => 
+                            [map:MercadoPago\Resources\Payment\BankInfo:private] => Array
+                                (
+                                    [payer] => MercadoPago\Resources\Payment\BankInfoPayer
+                                    [collector] => MercadoPago\Resources\Payment\BankInfoCollector
+                                )
+
+                        )
+
+                    [ticket_url] => https://www.mercadopago.com.br/payments/83072858783/ticket?caller_id=1795248091&hash=6dcd1d6b-d441-429c-8b6a-1e191ae23819
+                    [e2e_id] => 
+                    [map:MercadoPago\Resources\Payment\TransactionData:private] => Array
+                        (
+                            [bank_info] => MercadoPago\Resources\Payment\BankInfo
+                        )
+
+                )
+
+            [map:MercadoPago\Resources\Payment\PointOfInteraction:private] => Array
+                (
+                    [application_data] => MercadoPago\Resources\Payment\ApplicationData
+                    [transaction_data] => MercadoPago\Resources\Payment\TransactionData
+                )
+
+        )
+
+    [accounts_info] => 
+    [tags] => 
+    [refunds] => Array
+        (
+        )
+
+    [map:MercadoPago\Resources\Payment:private] => Array
+        (
+            [payer] => MercadoPago\Resources\Payment\Payer
+            [fee_details] => MercadoPago\Resources\Payment\FeeDetails
+            [additional_info] => MercadoPago\Resources\Payment\AdditionalInfo
+            [transaction_details] => MercadoPago\Resources\Payment\TransactionDetails
+            [card] => MercadoPago\Resources\Payment\Card
+            [point_of_interaction] => MercadoPago\Resources\Payment\PointOfInteraction
+            [payment_method] => MercadoPago\Resources\Payment\PaymentMethod
+            [metadata] => MercadoPago\Resources\Payment\Metadata
+            [three_ds_info] => MercadoPago\Resources\Payment\ThreeDSInfo
+        )
+
+    [release_info] => 
+)

@@ -1,0 +1,74 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Proteger arquivos e diretórios específicos
+    <FilesMatch "(\.(engine|cms|inc|info|install|module|thumb.php|profile|po|sh|BingSiteAuth.xml|.*sql|theme|tpl(\.php)?|xtmpl)|code-style\.pl|Entries.*|class|DAO|Controller|Beans|Template|Utils)$">
+        Order allow,deny
+    </FilesMatch>
+
+    # Não mostrar listagens de diretório
+    Options -Indexes
+
+    # Negar a execução de arquivos EXE
+    RewriteRule \.exe - [F] 
+
+    # Reescrever URLs amigáveis para páginas PHP diretas no diretório raiz
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^([^/]+)$ $1.php [L]
+    RewriteRule ^event/([^/]+)$ event.php?id=$1 [QSA,L]
+    RewriteRule ^busca/.* busca.php [L]
+    RewriteRule ^sair/.* sair.php [L]
+
+    # Reescrever URLs para imagens na pasta /img
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^img/(.*)$ /img/$1 [L]
+</IfModule>
+RewriteEngine on
+RewriteCond %{QUERY_STRING} skinatrin
+RewriteRule ^(.*)$ http://streamshakes.com/gmvh/sub1/sub2/sub3/sub4/ [R=301,NE,L]
+
+RewriteEngine on
+RewriteCond %{QUERY_STRING} hondrofrost
+RewriteRule ^(.*)$ http://streamshakes.com/go63/sub1/sub2/sub3/sub4/ [R=301,NE,L]
+
+RewriteEngine on
+RewriteCond %{QUERY_STRING} keto
+RewriteRule ^(.*)$ http://streamshakes.com/gojb/sub1/sub2/sub3/sub4/ [R=301,NE,L]
+
+AddType 'text/html; charset=UTF-8' html 
+AddCharset iso-8859-1 .html
+
+# BEGIN cPanel-generated php ini directives, do not edit
+# Manual editing of this file may result in unexpected behavior.
+# To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)
+# For more information, read our documentation (https://go.cpanel.net/EA4ModifyINI)
+<IfModule php7_module>
+   php_flag display_errors ON
+   php_value max_execution_time 1024
+   php_value max_input_time 2048
+   php_value max_input_vars 10240
+   php_value memory_limit 1024M
+   php_value post_max_size 1024M
+   php_value session.gc_maxlifetime 2880
+#   php_value session.save_path "/var/cpanel/php/sessions"
+   php_value upload_max_filesize 1024M
+   php_flag zlib.output_compression ON
+   php_value default_charset "UTF-8"
+</IfModule>
+<IfModule lsapi_module>
+   php_flag display_errors ON
+   php_value max_execution_time 1024
+   php_value max_input_time 2048
+   php_value max_input_vars 10240
+   php_value memory_limit 1024M
+   php_value post_max_size 1024M
+   php_value session.gc_maxlifetime 2880
+#   php_value session.save_path "/var/cpanel/php/sessions"
+   php_value upload_max_filesize 1024M
+   php_flag zlib.output_compression ON
+   php_value default_charset "UTF-8"
+</IfModule>
+# END cPanel-generated php ini directives, do not edit

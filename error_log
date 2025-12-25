@@ -1,0 +1,506 @@
+[27-Aug-2024 10:02:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[28-Aug-2024 14:10:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[30-Aug-2024 01:25:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[31-Aug-2024 11:00:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[01-Sep-2024 15:15:56 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[01-Sep-2024 19:55:54 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[01-Sep-2024 19:55:54 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[01-Sep-2024 19:55:59 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[01-Sep-2024 19:55:59 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[03-Sep-2024 19:12:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[04-Sep-2024 19:47:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[07-Sep-2024 01:53:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[09-Sep-2024 19:17:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home2/ingressobala/public_html/db/config.php:7
+Stack trace:
+#0 /home2/ingressobala/public_html/db/config.php(7): mysqli->__construct()
+#1 /home2/ingressobala/public_html/index.php(2): include('/home2/ingresso...')
+#2 {main}
+  thrown in /home2/ingressobala/public_html/db/config.php on line 7
+[23-Sep-2024 10:01:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[28-Sep-2024 22:33:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home2/ingressobala/public_html/db/config.php:7
+Stack trace:
+#0 /home2/ingressobala/public_html/db/config.php(7): mysqli->__construct()
+#1 /home2/ingressobala/public_html/index.php(2): include('/home2/ingresso...')
+#2 {main}
+  thrown in /home2/ingressobala/public_html/db/config.php on line 7
+[08-Oct-2024 00:34:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[08-Oct-2024 08:40:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[26-Oct-2024 02:44:51 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[26-Oct-2024 02:44:51 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[26-Oct-2024 02:44:51 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[26-Oct-2024 02:44:51 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[26-Oct-2024 02:44:51 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[26-Oct-2024 02:44:51 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[26-Oct-2024 20:24:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'where clause' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[08-Nov-2024 04:31:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[08-Nov-2024 11:06:55 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[22-Nov-2024 23:34:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[02-Dec-2024 12:46:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[07-Dec-2024 11:15:14 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[24-Dec-2024 20:49:45 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[24-Dec-2024 20:49:45 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[24-Dec-2024 20:49:45 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[24-Dec-2024 20:49:45 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[24-Dec-2024 20:49:45 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[24-Dec-2024 20:49:45 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[06-Jan-2025 13:16:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[16-Jan-2025 06:47:22 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[16-Jan-2025 06:47:22 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[16-Jan-2025 06:47:22 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[16-Jan-2025 06:47:22 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[16-Jan-2025 06:47:25 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[16-Jan-2025 06:47:25 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[18-Jan-2025 10:43:31 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[18-Jan-2025 10:43:31 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[18-Jan-2025 10:44:01 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[18-Jan-2025 10:44:01 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[08-Feb-2025 17:09:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[12-Feb-2025 04:18:43 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[12-Feb-2025 04:18:43 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[12-Feb-2025 04:18:43 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[12-Feb-2025 04:18:43 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[12-Feb-2025 04:18:43 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[12-Feb-2025 04:18:43 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[13-Feb-2025 09:07:34 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[13-Feb-2025 09:07:34 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[13-Feb-2025 09:07:34 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[13-Feb-2025 09:07:34 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[13-Feb-2025 09:07:34 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[13-Feb-2025 09:07:34 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[14-Feb-2025 17:21:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[14-Feb-2025 21:28:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[18-Feb-2025 14:13:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[20-Feb-2025 21:48:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[22-Feb-2025 06:24:19 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[25-Feb-2025 19:36:41 UTC] PHP Warning:  require(/home2/ingressobala/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home2/ingressobala/public_html/server.php on line 3
+[25-Feb-2025 19:36:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/ingressobala/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home2/ingressobala/public_html/server.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/ingressobala/public_html/server.php on line 3
+[27-Feb-2025 05:14:07 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[27-Feb-2025 19:07:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[01-Mar-2025 19:46:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[07-Mar-2025 19:01:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[08-Mar-2025 06:58:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[08-Mar-2025 07:38:21 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[14-Mar-2025 01:06:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[14-Mar-2025 09:40:16 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[15-Mar-2025 20:44:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[18-Mar-2025 10:27:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[19-Mar-2025 04:35:25 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[19-Mar-2025 04:35:25 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[19-Mar-2025 04:35:25 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[19-Mar-2025 04:35:25 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[19-Mar-2025 04:35:25 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[19-Mar-2025 04:35:25 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[20-Mar-2025 17:18:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[25-Mar-2025 23:34:19 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[25-Mar-2025 23:34:19 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[25-Mar-2025 23:34:19 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[25-Mar-2025 23:34:19 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[25-Mar-2025 23:34:19 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[25-Mar-2025 23:34:19 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[26-Mar-2025 23:13:48 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[26-Mar-2025 23:13:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[26-Mar-2025 23:13:48 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[26-Mar-2025 23:13:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[26-Mar-2025 23:13:48 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[26-Mar-2025 23:13:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[27-Mar-2025 00:36:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[27-Mar-2025 00:56:58 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[27-Mar-2025 00:56:58 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[27-Mar-2025 00:56:58 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[27-Mar-2025 00:56:58 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[27-Mar-2025 00:56:58 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[27-Mar-2025 00:56:58 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[02-Apr-2025 05:38:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[05-Apr-2025 05:19:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[08-Apr-2025 18:28:27 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[08-Apr-2025 18:28:27 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[08-Apr-2025 18:28:27 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[08-Apr-2025 18:28:27 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[08-Apr-2025 18:28:27 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[08-Apr-2025 18:28:27 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[08-Apr-2025 21:37:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[12-Apr-2025 10:43:29 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[12-Apr-2025 10:43:29 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[12-Apr-2025 10:43:29 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[12-Apr-2025 10:43:29 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[12-Apr-2025 10:43:29 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[12-Apr-2025 10:43:29 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[12-Apr-2025 17:59:46 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[12-Apr-2025 17:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[12-Apr-2025 17:59:46 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[12-Apr-2025 17:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[12-Apr-2025 17:59:46 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[12-Apr-2025 17:59:46 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[15-Apr-2025 17:29:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[20-Apr-2025 00:20:29 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[20-Apr-2025 00:20:29 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[22-Apr-2025 20:45:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[24-Apr-2025 23:18:54 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[27-Apr-2025 07:08:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[29-Apr-2025 08:59:42 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[29-Apr-2025 08:59:42 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[29-Apr-2025 08:59:42 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[29-Apr-2025 08:59:42 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[29-Apr-2025 08:59:42 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[29-Apr-2025 08:59:42 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[29-Apr-2025 10:13:12 UTC] PHP Warning:  require(/home2/ingressobala/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home2/ingressobala/public_html/server.php on line 3
+[29-Apr-2025 10:13:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/ingressobala/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home2/ingressobala/public_html/server.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/ingressobala/public_html/server.php on line 3
+[29-Apr-2025 19:51:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[03-May-2025 13:21:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[04-May-2025 20:12:33 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[05-May-2025 07:50:48 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[05-May-2025 07:50:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[05-May-2025 07:50:48 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[05-May-2025 07:50:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[05-May-2025 07:50:48 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[05-May-2025 07:50:48 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[05-May-2025 09:02:37 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[05-May-2025 09:02:37 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[05-May-2025 09:02:37 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[05-May-2025 09:02:37 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[05-May-2025 09:02:37 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[05-May-2025 09:02:37 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[05-May-2025 09:02:53 UTC] PHP Warning:  require(/home2/ingressobala/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home2/ingressobala/public_html/server.php on line 3
+[05-May-2025 09:02:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/ingressobala/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home2/ingressobala/public_html/server.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/ingressobala/public_html/server.php on line 3
+[05-May-2025 11:56:33 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[05-May-2025 11:56:33 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[05-May-2025 11:56:33 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[05-May-2025 11:56:33 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[05-May-2025 11:56:33 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[05-May-2025 11:56:33 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[06-May-2025 21:45:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[07-May-2025 08:00:22 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[08-May-2025 22:05:30 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[09-May-2025 14:28:08 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[09-May-2025 14:28:08 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[09-May-2025 14:28:08 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[09-May-2025 14:28:08 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[09-May-2025 14:28:08 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[09-May-2025 14:28:08 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[12-May-2025 10:12:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[13-May-2025 21:12:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[15-May-2025 10:05:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[15-May-2025 12:36:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[16-May-2025 15:41:07 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[17-May-2025 06:00:14 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[17-May-2025 11:19:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[17-May-2025 20:31:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[17-May-2025 23:28:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[19-May-2025 08:30:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[20-May-2025 16:59:42 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[25-May-2025 09:58:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[27-May-2025 13:04:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[27-May-2025 19:30:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home2/ingressobala/public_html/db/config.php:7
+Stack trace:
+#0 /home2/ingressobala/public_html/db/config.php(7): mysqli->__construct()
+#1 /home2/ingressobala/public_html/index.php(2): include('/home2/ingresso...')
+#2 {main}
+  thrown in /home2/ingressobala/public_html/db/config.php on line 7
+[27-May-2025 19:30:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home2/ingressobala/public_html/db/config.php:7
+Stack trace:
+#0 /home2/ingressobala/public_html/db/config.php(7): mysqli->__construct()
+#1 /home2/ingressobala/public_html/index.php(2): include('/home2/ingresso...')
+#2 {main}
+  thrown in /home2/ingressobala/public_html/db/config.php on line 7
+[29-May-2025 06:57:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[17-Jun-2025 08:06:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'empresa' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[30-Jun-2025 16:25:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[18-Aug-2025 00:00:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[18-Aug-2025 07:46:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[19-Aug-2025 17:51:41 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[19-Aug-2025 17:51:41 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[19-Aug-2025 17:51:41 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[19-Aug-2025 17:51:41 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[19-Aug-2025 17:51:41 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[19-Aug-2025 17:51:41 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[23-Aug-2025 10:20:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[23-Aug-2025 10:36:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[23-Aug-2025 14:14:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[23-Aug-2025 22:32:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[24-Aug-2025 04:29:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[24-Aug-2025 09:26:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[24-Aug-2025 14:41:45 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[26-Aug-2025 13:00:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[26-Aug-2025 14:51:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[27-Aug-2025 10:07:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '[0]%' OR descricao_evento LIKE '%PONTAL DO PARANá'[0]%' OR cidade_evento LIK...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[28-Aug-2025 01:04:42 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '[0]%' OR descricao_evento LIKE '%COLOMBO'[0]%' OR cidade_evento LIKE '%COLOMB...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[28-Aug-2025 11:59:24 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[28-Aug-2025 12:58:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[29-Aug-2025 12:11:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'DO PARANá'%' OR cidade_evento LIKE '%PONTAL DO PARANá'%' OR local_evento LI...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[29-Aug-2025 13:55:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%COLOMBO'%' OR local_evento LIKE '%COLOMBO'%' OR i...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[30-Aug-2025 16:30:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[30-Aug-2025 17:43:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[21-Sep-2025 06:32:53 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[24-Sep-2025 15:35:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[24-Sep-2025 18:54:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[25-Sep-2025 01:44:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[25-Sep-2025 05:15:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[15-Oct-2025 03:12:22 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 14
+[15-Oct-2025 03:12:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 14
+[15-Oct-2025 03:12:22 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 200
+[15-Oct-2025 03:12:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 200
+[15-Oct-2025 03:12:22 UTC] PHP Warning:  Undefined variable $listaCategorias in /home2/ingressobala/public_html/menu.php on line 228
+[15-Oct-2025 03:12:22 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home2/ingressobala/public_html/menu.php on line 228
+[19-Oct-2025 09:32:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[24-Oct-2025 22:54:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[25-Oct-2025 12:11:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '123%' OR descricao_evento LIKE '%COLOMBO'123%' OR cidade_evento LIKE '%COLOMB...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[28-Oct-2025 17:52:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[31-Oct-2025 17:49:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%CURITIBA'%' OR local_evento LIKE '%CURITIBA'%' OR...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[31-Oct-2025 18:00:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ''%' OR cidade_evento LIKE '%CURITIBA'%' OR local_evento LIKE '%CURITIBA'%' OR...' at line 1 in /home2/ingressobala/public_html/busca.php:42
+Stack trace:
+#0 /home2/ingressobala/public_html/busca.php(42): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/busca.php on line 42
+[05-Nov-2025 10:37:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[17-Nov-2025 04:20:14 UTC] PHP Warning:  session_start(): Session ID is too long or contains illegal characters. Only the A-Z, a-z, 0-9, &quot;-&quot;, and &quot;,&quot; characters are allowed in /home2/ingressobala/public_html/includes/header.php on line 2
+[17-Nov-2025 04:20:14 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /opt/alt/php82/var/lib/php/session) in /home2/ingressobala/public_html/includes/header.php on line 2
+[17-Nov-2025 04:30:27 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[23-Nov-2025 13:01:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/ingressobala/public_html/includes/header.php:84) in /home2/ingressobala/public_html/minha_conta.php on line 8
+[26-Nov-2025 18:52:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'index.php' in 'WHERE' in /home2/ingressobala/public_html/event.php:13
+Stack trace:
+#0 /home2/ingressobala/public_html/event.php(13): mysqli->query()
+#1 {main}
+  thrown in /home2/ingressobala/public_html/event.php on line 13
+[17-Dec-2025 22:26:42 UTC] PHP Warning:  require(/home2/ingressobala/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home2/ingressobala/public_html/server.php on line 3
+[17-Dec-2025 22:26:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/ingressobala/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home2/ingressobala/public_html/server.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/ingressobala/public_html/server.php on line 3
+[17-Dec-2025 22:26:42 UTC] PHP Warning:  require(/home2/ingressobala/public_html/vendor/autoload.php): Failed to open stream: No such file or directory in /home2/ingressobala/public_html/server.php on line 3
+[17-Dec-2025 22:26:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home2/ingressobala/public_html/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home2/ingressobala/public_html/server.php:3
+Stack trace:
+#0 {main}
+  thrown in /home2/ingressobala/public_html/server.php on line 3
